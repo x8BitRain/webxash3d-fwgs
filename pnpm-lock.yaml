@@ -179,8 +179,8 @@ importers:
         specifier: 4.9.5
         version: 4.9.5
       xash3d-fwgs:
-        specifier: latest
-        version: 1.2.2
+        specifier: workspace:*
+        version: link:../../packages/xash3d-fwgs
     devDependencies:
       react-app-rewired:
         specifier: ^2.2.1

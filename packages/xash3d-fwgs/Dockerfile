@@ -1,4 +1,4 @@
-FROM emscripten/emsdk:4.0.23
+FROM emscripten/emsdk:6.0.0-arm64
 
 WORKDIR /xash3d-fwgs
 COPY xash3d-fwgs .
