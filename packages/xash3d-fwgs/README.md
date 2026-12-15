@@ -1,6 +1,6 @@
 # Xash3D-FWGS Emscripten TypeScript
 
-[![Join our Discord](https://img.shields.io/discord/1397890383605927967?color=5865F2&label=Discord&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/cRNGjWfTDd)
+Originally created by [yohimik](https://github.com/yohimik)
 
 A powerful TypeScript wrapper and extension layer for the [Xash3D FWGS](https://github.com/FWGS/xash3d-fwgs) engine compiled with Emscripten. 
 This project enables seamless integration of the engine into modern web and cross-platform environments with **zero dependencies**, **network protocol abstraction**, and **JavaScript bindings for direct engine console script execution**.
@@ -19,16 +19,9 @@ This project enables seamless integration of the engine into modern web and cros
 
 ---
 
-## 🌐 Discord Community
-
-Need help? Want to share your project or ideas?
-**[Join our Discord community](https://discord.gg/cRNGjWfTDd)** to connect with others!
-
----
-
 ## 🧩 Usage
 
-To get started quickly, check out the [examples/](https://github.com/yohimik/webxash3d-fwgs/tree/main/examples) folder for real-world usage with:
+To get started quickly, check out the [examples/](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/examples) folder for real-world usage with:
 
 * WebRTC transport
 * File system mount
@@ -55,9 +48,9 @@ x.quit()
 
 The following SDKs are available to run specific mods or games:
 
-* [hlsdk-portable](https://www.npmjs.com/package/hlsdk-portable): Run Half-Life and compatible mods.
-* [cs16-client](https://www.npmjs.com/package/cs16-client): Run Counter-Strike 1.6 and its based mods.
+* [hlsdk-portable](../hlsdk-portable): Run Half-Life and compatible mods.
+* [cs16-client](../cs16-client): Run Counter-Strike 1.6 and its based mods.
 
 ## 📝 Changelog
 
-See [CHANGELOG.md](https://github.com/yohimik/webxash3d-fwgs/tree/main/packages/xash3d-fwgs/CHANGELOG.md) for a full list of updates and release history.
+See [CHANGELOG.md](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/packages/xash3d-fwgs/CHANGELOG.md) for a full list of updates and release history.
