@@ -2,7 +2,7 @@
   "name": "webxash3d-mserver",
   "version": "0.0.1",
   "description": "WebXash3D MServer",
-  "homepage": "https://github.com/yohimik/webxash3d-fwgs",
+  "homepage": "https://github.com/x8BitRain/webxash3d-fwgs",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yohimik/webxash3d-fwgs.git"
+    "url": "git+https://github.com/x8BitRain/webxash3d-fwgs.git"
   },
   "keywords": [
     "xash3d",

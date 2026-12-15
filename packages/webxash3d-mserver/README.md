@@ -1,6 +1,6 @@
 # 📡 WebXash3D-MServer
 
-[![Join our Discord](https://img.shields.io/discord/1397890383605927967?color=5865F2&label=Discord&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/cRNGjWfTDd)
+Originally created by [yohimik](https://github.com/yohimik)
 
 > In-game server registration + WebRTC signaling middleware for WebXash3D-powered multiplayer games.
 > Built with Fastify, written in TypeScript, powered by Swagger, and designed for real-time gaming.
@@ -16,10 +16,11 @@
 
 ## 📦 Installation
 
+This package is not published to npm. Build it from this monorepo:
+
 ```shell
-npm install webxash3d-mserver
-# or
-yarn add webxash3d-mserver
+pnpm install
+pnpm --filter webxash3d-mserver build
 ```
 
 ## 🚀 Quick Start
@@ -63,15 +64,10 @@ It abstracts away the boring parts of multiplayer infrastructure so you can focu
 | `WS`   | `/ws`         | WS endpoint (client ↔ peer)                   |
 | `GET`  | `/docs`       | Swagger UI (auto-generated API docs)          |
 
-## 🌐 Discord Community
-
-Need help? Want to share your project or ideas?
-**[Join our Discord community](https://discord.gg/cRNGjWfTDd)** to connect with others!
-
 ## 📄 License
 
 MIT License — free for personal and commercial use.
 
 ## 📝 Changelog
 
-See [CHANGELOG.md](https://github.com/yohimik/webxash3d-fwgs/tree/main/packages/webxash3d-mserver/CHANGELOG.md) for a full list of updates and release history.
+See [CHANGELOG.md](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/packages/webxash3d-mserver/CHANGELOG.md) for a full list of updates and release history.
