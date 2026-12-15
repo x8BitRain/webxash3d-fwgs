@@ -4,7 +4,7 @@ This image provides a **plug-and-play Docker image** for running a fully functio
 and dedicated server via the web. Powered by **Xash3D FWGS**, **WebRTC**, and modern web tooling, this setup allows for
 in-browser gameplay and remote multiplayer support.
 
-Repository: [github.com/yohimik/webxash3d-fwgs/docker/cs-web-server](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server)
+Repository: [github.com/x8BitRain/webxash3d-fwgs/docker/cs-web-server](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server)
 ---
 
 ## 🧱 Features
@@ -20,7 +20,7 @@ Repository: [github.com/yohimik/webxash3d-fwgs/docker/cs-web-server](https://git
 
 ## 🎯 Looking for AMX Mod X Support?
 
-If you want **AMX Mod X and Metamod pre-installed and ready to use**, check out the [cs-web-server-metpamx](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server-metpamx) variant. It includes:
+If you want **AMX Mod X and Metamod pre-installed and ready to use**, check out the [cs-web-server-metpamx](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server-metpamx) variant. It includes:
 - Pre-configured Metamod-P
 - AMX Mod X with all base modules
 - Ready for custom plugins out of the box
@@ -131,10 +131,7 @@ To include custom plugins:
 * Mount a volume to `/xashds` inside the container
 * Or copy plugin files into the Docker build context
 
-## 🌐 Discord Community
-
-Need help? Want to share your project or ideas?
-**[Join our Discord community](https://discord.gg/cRNGjWfTDd)** to connect with others!
+Originally created by [yohimik](https://github.com/yohimik)
 
 ## 📜 License
 
@@ -143,9 +140,9 @@ See the [LICENSE](./LICENSE.md) file for more information.
 
 ## 📝 Changelog
 
-See [CHANGELOG.md](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server/CHANGELOG.md) for a full
+See [CHANGELOG.md](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server/CHANGELOG.md) for a full
 list of updates and release history.
 
 ## 🔗 Related Projects
 
-- [cs-web-server-metpamx](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server-metpamx) - Version with AMX Mod X & Metamod pre-installed
+- [cs-web-server-metpamx](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server-metpamx) - Version with AMX Mod X & Metamod pre-installed

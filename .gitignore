@@ -1,5 +1,7 @@
 .idea
-hl
+.claude
+.agents
+.hl
 node_modules
 .DS_Store
 **/public/v/

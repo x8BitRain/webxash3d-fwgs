@@ -1,14 +1,10 @@
 # Xash3D-FWGS Emscripten Web Ports Monorepo <img alt="WebXash3D icon" align="right" width="128" height="128" src="./screenshots/logo.png" />
 
-[![Join our Discord](https://img.shields.io/discord/1397890383605927967?color=5865F2&label=Discord&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/cRNGjWfTDd)
+Originally created by [yohimik](https://github.com/yohimik)
 
 This project is a [Lerna](https://lerna.js.org)-managed monorepo for running and compiling WebAssembly builds of [Xash3D-FWGS](https://github.com/FWGS/xash3d-fwgs), an open-source reimplementation of the GoldSource engine, in the browser using [Emscripten](https://emscripten.org/).
 
 ---
-
-```shell
-npm install xash3d-fwgs hlsdk-portable cs16-client
-```
 
 ```typescript
 import { Xash3D } from "xash3d-fwgs"
@@ -56,7 +52,7 @@ All servers support browser-to-server networking and are fully Dockerized for ea
 ### Clone the repository
 
 ```shell
-git clone --recurse-submodules https://github.com/yohimik/webxash3d-fwgs.git
+git clone --recurse-submodules https://github.com/x8BitRain/webxash3d-fwgs.git
 cd webxash3d-fwgs
 ```
 
@@ -114,11 +110,6 @@ Cannot be supported at this moment (wait for `freevgui`).
 ![webrtc screenshot 0](./screenshots/webrtc0.png)
 
 </details>
-
-## Discord Community
-
-Need help? Want to share your project or ideas?
-**[Join our Discord community](https://discord.gg/cRNGjWfTDd)** to connect with others!
 
 # TODO
 

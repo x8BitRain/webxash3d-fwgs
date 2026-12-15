@@ -28,13 +28,13 @@ Special thanks that made this project possible:
 
 ## 🆚 Difference from Base Version
 
-This image extends the base [cs-web-server](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server) with:
+This image extends the base [cs-web-server](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server) with:
 - **Metamod-P** pre-installed and configured
 - **AMX Mod X** pre-installed with all base modules
 - Modified `liblist.gam` to load Metamod automatically
 - Pre-configured plugin directories and files
 
-If you don't need AMX Mod X or prefer a vanilla server, use the [base cs-web-server](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server) instead.
+If you don't need AMX Mod X or prefer a vanilla server, use the [base cs-web-server](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server) instead.
 
 ---
 
@@ -103,7 +103,7 @@ Then open `http://<your-server-ip>:27016` in your browser!
 
 ## 🌍 Environment Variables
 
-Variables available from [base image](https://github.com/yohimik/webxash3d-fwgs/blob/main/docker/cs-web-server/README.md#-environment-variables)
+Variables available from [base image](https://github.com/x8BitRain/webxash3d-fwgs/blob/main/docker/cs-web-server/README.md#-environment-variables)
 
 ## 🛠️ Customization
 
@@ -146,10 +146,7 @@ volumes:
 
 The Metamod plugins are configured in `/xashds/cstrike/addons/metamod/plugins.ini`
 
-## 🌐 Discord Community
-
-Need help? Want to share your project or ideas?
-**[Join our Discord community](https://discord.gg/cRNGjWfTDd)** to connect with others!
+Originally created by [yohimik](https://github.com/yohimik)
 
 ## 📜 License
 
@@ -158,9 +155,9 @@ See the [LICENSE](./LICENSE.md) file for more information.
 
 ## 📝 Changelog
 
-See [CHANGELOG.md](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server-metpamx/CHANGELOG.md) for a full
+See [CHANGELOG.md](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server-metpamx/CHANGELOG.md) for a full
 list of updates and release history.
 
 ## 🔗 Related Projects
 
-- [cs-web-server](https://github.com/yohimik/webxash3d-fwgs/tree/main/docker/cs-web-server) - Vanilla version without AMX Mod X
+- [cs-web-server](https://github.com/x8BitRain/webxash3d-fwgs/tree/main/docker/cs-web-server) - Vanilla version without AMX Mod X

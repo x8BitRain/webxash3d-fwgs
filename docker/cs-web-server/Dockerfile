@@ -8,7 +8,7 @@ ENV PKG_CONFIG_PATH=/usr/lib/i386-linux-gnu/pkgconfig
 
 WORKDIR /xash
 
-RUN git clone --branch merged --single-branch https://github.com/yohimik/xash3d-fwgs . \
+RUN git clone --branch merged --single-branch https://github.com/x8BitRain/xash3d-fwgs . \
     && git submodule update --init --recursive
 
 RUN ./waf configure -T release -d --enable-openmp && ./waf build
