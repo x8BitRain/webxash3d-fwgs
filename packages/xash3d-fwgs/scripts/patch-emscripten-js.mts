@@ -31,48 +31,48 @@ async function main() {
     // fix CJS export to EJS
     f.replaceAll(`if(typeof exports==="object"&&typeof module==="object"){module.exports=Xash3D;module.exports.default=Xash3D}else if(typeof define==="function"&&define["amd"])define([],()=>Xash3D);`,
         'export default Xash3D;')
-    //
-    // // add on start async FS callback
-    // f.deleteAll('run();')
-    // f.deleteAll(';if(runtimeInitialized){moduleRtn=Module}else{moduleRtn=new Promise((resolve,reject)=>{readyPromiseResolve=resolve;readyPromiseReject=reject})}')
-    //
-    // // return engine funcs instead of runtime promise
-    // f.replaceAll('return moduleRtn', `
-    //     return {
-    //         Module,
-    //         FS,
-    //         SOCKFS,
-    //         DNS,
-    //         HEAPU32,
-    //         HEAP32,
-    //         HEAP16,
-    //         HEAP8,
-    //         HEAPU8,
-    //         getValue,
-    //         addFunction,
-    //         removeFunction,
-    //         setValue,
-    //         writeArrayToMemory,
-    //         intArrayFromString,
-    //         writeSockaddr,
-    //         readSockaddr,
-    //         AsciiToString,
-    //         _malloc,
-    //         addRunDependency,
-    //         removeRunDependency,
-    //         start: () => {
-    //             run();
-    //             if (runtimeInitialized) {
-    //                 moduleRtn = Module
-    //             } else {
-    //                 moduleRtn = new Promise((resolve, reject) => {
-    //                     readyPromiseResolve = resolve;
-    //                     readyPromiseReject = reject
-    //                 })
-    //             }
-    //         },
-    //     };
-    // `)
+
+    // add on start async FS callback
+    f.deleteAll('run();')
+    f.deleteAll(';if(runtimeInitialized){moduleRtn=Module}else{moduleRtn=new Promise((resolve,reject)=>{readyPromiseResolve=resolve;readyPromiseReject=reject})}')
+
+    // return engine funcs instead of runtime promise
+    f.replaceAll('return moduleRtn', `
+        return {
+            Module,
+            FS,
+            SOCKFS,
+            DNS,
+            HEAPU32,
+            HEAP32,
+            HEAP16,
+            HEAP8,
+            HEAPU8,
+            getValue,
+            addFunction,
+            removeFunction,
+            setValue,
+            writeArrayToMemory,
+            intArrayFromString,
+            writeSockaddr,
+            readSockaddr,
+            AsciiToString,
+            _malloc,
+            addRunDependency,
+            removeRunDependency,
+            start: () => {
+                run();
+                if (runtimeInitialized) {
+                    moduleRtn = Module
+                } else {
+                    moduleRtn = new Promise((resolve, reject) => {
+                        readyPromiseResolve = resolve;
+                        readyPromiseReject = reject
+                    })
+                }
+            },
+        };
+    `)
 
     await f.save()
 }
